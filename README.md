@@ -6,14 +6,13 @@ _________________
 
 <p>📛 I'm Mark Ryan Jancorda a.k.a Ryjin210</p>
 <p> 🧑 Pronouns: He/Him </p>
-<p>🏫 Studies Bachelor of Science in Information Technology at Cavite State University Bacoor Campus</p>
 <p>🏠 Bacoor Cavite, Philippines</p>
 
 <br>
 
 <h2><b>Organizations I'm taking part of:</b></h2>
 <p>☂️ GitHub Field Day Core Team (<b>Core Team Lead</b>)</p>
-<p>🚩 GitHub Campus Expert (<b>Since January 2021</b>)</p>
+<p>🚩 GitHub Campus Expert Alumni (<b>Since January 2021</b>)</p>
 <p>✅ SurPath Hub Community (<b>Community Manager</b>)</p>
 <p>✅ WebX DAO (<b>Community Contributor</b>)</p>
 <p>✅ Open Source Software PH (<b>Community Contributor</b>)</p>
