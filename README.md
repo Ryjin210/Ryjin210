@@ -118,30 +118,25 @@ I'm a **freelance full-stack WordPress developer and virtual consultant** who tu
 | **School Portal, Regis Marie College** | React and Supabase portal for a college |
 | **Lalamove Booking System** *(BSIT thesis)* | PHP food-ordering site that books riders through the Lalamove API and emails a tracking link |
 | **Kira** | Personal AI assistant in Python on local Ollama models, evolving into a voice-controlled Jarvis-style companion |
-| **Portfolio Redesign** | Custom WordPress theme with an "electric blue split" layout, built locally |
 
 <br/>
 
-## 🌐 Selected Websites
+## 🌐 Websites I've Shipped
 
 <div align="center">
 <sub>Live public sites I've worked on as a developer · click a logo to visit</sub>
-
-<table>
-<tr>
-<td align="center" width="25%"><a href="https://mc.suzuki.com.ph/"><img src="assets/clients/suzuki.png" alt="Suzuki MC PH"/></a></td>
-<td align="center" width="25%"><a href="https://dito.ph/"><img src="assets/clients/dito.png" alt="DITO"/></a></td>
-<td align="center" width="25%"><a href="https://paynamics.com/"><img src="assets/clients/paynamics.png" alt="Paynamics"/></a></td>
-<td align="center" width="25%"><a href="https://makro.com.ph/"><img src="assets/clients/makro.png" alt="Makro"/></a></td>
-</tr>
-</table>
-<table>
-<tr>
-<td align="center" width="33%"><a href="https://arcway.ph/"><img src="assets/clients/arcway.png" alt="Arcway"/></a></td>
-<td align="center" width="33%"><a href="https://valleyex.ca/"><img src="assets/clients/valleyex.png" alt="Valleyex"/></a></td>
-<td align="center" width="33%"><a href="https://www.q2hrsolutions.com/"><img src="assets/clients/q2hrsolutions.png" alt="Q2 HR Solutions"/></a></td>
-</tr>
-</table>
+<br/><br/>
+<p align="center">
+<a href="https://mc.suzuki.com.ph/"><img src="assets/clients/suzuki.png" alt="Suzuki MC PH" width="23%"/></a>
+<a href="https://dito.ph/"><img src="assets/clients/dito.png" alt="DITO" width="23%"/></a>
+<a href="https://paynamics.com/"><img src="assets/clients/paynamics.png" alt="Paynamics" width="23%"/></a>
+<a href="https://makro.com.ph/"><img src="assets/clients/makro.png" alt="Makro" width="23%"/></a>
+</p>
+<p align="center">
+<a href="https://arcway.ph/"><img src="assets/clients/arcway.png" alt="Arcway" width="23%"/></a>
+<a href="https://valleyex.ca/"><img src="assets/clients/valleyex.png" alt="Valleyex" width="23%"/></a>
+<a href="https://www.q2hrsolutions.com/"><img src="assets/clients/q2hrsolutions.png" alt="Q2 HR Solutions" width="23%"/></a>
+</p>
 </div>
 
 <br/>
@@ -161,14 +156,6 @@ I'm a **freelance full-stack WordPress developer and virtual consultant** who tu
 <div align="center">
 
 <img height="170" src="https://streak-stats.demolab.com/?user=Ryjin210&theme=tokyonight&hide_border=true" alt="Streak stats"/>
-
-<br/>
-
-<img height="165" src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details"/>
-<img height="165" src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats"/>
-
-<img height="165" src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language"/>
-<img height="165" src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages"/>
 
 </div>
 
