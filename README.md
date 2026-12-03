@@ -122,79 +122,36 @@ I'm a **freelance full-stack WordPress developer and virtual consultant** who tu
 
 <br/>
 
-## 🌐 Live Websites I've Worked On
+## 🌐 Selected Websites
 
-<sub>All sites below are public and live. Project internals, credentials and anything covered by client agreements are not shared here.</sub>
+<div align="center">
+<sub>Live public sites I've worked on as a developer · click a logo to visit</sub>
 
-<table width="100%">
+<table>
 <tr>
-<td width="33%" valign="top">
-
-**🏢 Delivered at ExaWeb Corporation**
-
-- [Suzuki MC PH](https://mc.suzuki.com.ph/)
-- [DITO](https://dito.ph/)
-- [Paynamics](https://paynamics.com/)
-- [Makro](https://makro.com.ph/)
-- [Arcway](https://arcway.ph/)
-- [Q2 HR Solutions](https://www.q2hrsolutions.com/)
-- [Asian Eye Institute](https://asianeyeinstitute.com/)
-- [Compresstech](https://www.compresstech.com.ph/)
-- [Saltegra](https://saltegra.com/)
-
-</td>
-<td width="33%" valign="top">
-
-**🤝 Via Smart VAs & Freelance**
-
-- [Valleyex](https://valleyex.ca/)
-- Solar Power Spark
-- River City PDX
-- Berdoll Pecan Farm
-- BECMA
-- Roam Creative
-- Plant Potential
-- Carrick Clinic
-- Dog Friendly Getaways
-- Hot Tub Hideaways
-
-</td>
-<td width="34%" valign="top">
-
-**🔧 What I do on these**
-
-- WordPress development and ongoing maintenance
-- Custom theme and plugin work
-- Elementor, ACF and WooCommerce builds
-- Payment and API integrations
-- Custom JS/CSS interfaces and forms
-- Performance and content updates
-
-</td>
+<td align="center" width="25%"><a href="https://mc.suzuki.com.ph/"><img src="assets/clients/suzuki.png" alt="Suzuki MC PH"/></a></td>
+<td align="center" width="25%"><a href="https://dito.ph/"><img src="assets/clients/dito.png" alt="DITO"/></a></td>
+<td align="center" width="25%"><a href="https://paynamics.com/"><img src="assets/clients/paynamics.png" alt="Paynamics"/></a></td>
+<td align="center" width="25%"><a href="https://makro.com.ph/"><img src="assets/clients/makro.png" alt="Makro"/></a></td>
 </tr>
 </table>
-
-
-
-<!-- ═══════════════════════════ EXPERIENCE ═══════════════════════════ -->
-## 💼 Experience
-
-- **Freelance Full-Stack WordPress Developer & Virtual Consultant**: independent client work
-- **ExaWeb Corporation**: client sites and integrations (Suzuki MC PH, Paynamics, DITO and more)
-- **Value Creation IT Consultancy**: IT consultancy and development
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://arcway.ph/"><img src="assets/clients/arcway.png" alt="Arcway"/></a></td>
+<td align="center" width="33%"><a href="https://valleyex.ca/"><img src="assets/clients/valleyex.png" alt="Valleyex"/></a></td>
+<td align="center" width="33%"><a href="https://www.q2hrsolutions.com/"><img src="assets/clients/q2hrsolutions.png" alt="Q2 HR Solutions"/></a></td>
+</tr>
+</table>
+</div>
 
 <br/>
 
 <!-- ═══════════════════════════ COMMUNITY ═══════════════════════════ -->
 ## 🌐 Community
 
-| | Organization | Role |
-| :-: | :-- | :-- |
-| ☂️ | **GitHub Field Day** | Core Team Lead |
-| 🚩 | **GitHub Campus Experts** | Alumni, since January 2021 |
-| 🧭 | **SurPath Hub Community** | Community Manager |
-| 🌍 | **WebX DAO** | Community Contributor |
-| 🔓 | **Open Source Software PH** | Community Contributor |
+<div align="center">
+<img src="assets/community.svg" alt="Community involvement" width="100%"/>
+</div>
 
 <br/>
 
@@ -204,10 +161,14 @@ I'm a **freelance full-stack WordPress developer and virtual consultant** who tu
 <div align="center">
 
 <img height="170" src="https://streak-stats.demolab.com/?user=Ryjin210&theme=tokyonight&hide_border=true" alt="Streak stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ryjin210&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
 
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ryjin210&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-<a href="https://github.com/Ryjin210/ryjinportfolio"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=Ryjin210&repo=ryjinportfolio&theme=tokyonight&hide_border=true" alt="Portfolio repo"/></a>
+<br/>
+
+<img height="165" src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details"/>
+<img height="165" src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats"/>
+
+<img height="165" src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language"/>
+<img height="165" src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages"/>
 
 </div>
 
