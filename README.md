@@ -127,15 +127,14 @@ I'm a **freelance full-stack WordPress developer and virtual consultant** who tu
 <sub>Live public sites I've worked on as a developer · click a logo to visit</sub>
 <br/><br/>
 <p align="center">
-<a href="https://mc.suzuki.com.ph/"><img src="assets/clients/suzuki.png" alt="Suzuki MC PH" width="23%"/></a>
-<a href="https://dito.ph/"><img src="assets/clients/dito.png" alt="DITO" width="23%"/></a>
-<a href="https://paynamics.com/"><img src="assets/clients/paynamics.png" alt="Paynamics" width="23%"/></a>
-<a href="https://makro.com.ph/"><img src="assets/clients/makro.png" alt="Makro" width="23%"/></a>
+<a href="https://mc.suzuki.com.ph/"><img src="assets/clients/suzuki.png" alt="Suzuki MC PH" width="31%"/></a>
+<a href="https://dito.ph/"><img src="assets/clients/dito.png" alt="DITO" width="31%"/></a>
+<a href="https://paynamics.com/"><img src="assets/clients/paynamics.png" alt="Paynamics" width="31%"/></a>
 </p>
 <p align="center">
-<a href="https://arcway.ph/"><img src="assets/clients/arcway.png" alt="Arcway" width="23%"/></a>
-<a href="https://valleyex.ca/"><img src="assets/clients/valleyex.png" alt="Valleyex" width="23%"/></a>
-<a href="https://www.q2hrsolutions.com/"><img src="assets/clients/q2hrsolutions.png" alt="Q2 HR Solutions" width="23%"/></a>
+<a href="https://makro.com.ph/"><img src="assets/clients/makro.png" alt="Makro" width="31%"/></a>
+<a href="https://arcway.ph/"><img src="assets/clients/arcway.png" alt="Arcway" width="31%"/></a>
+<a href="https://valleyex.ca/"><img src="assets/clients/valleyex.png" alt="Valleyex" width="31%"/></a>
 </p>
 </div>
 
