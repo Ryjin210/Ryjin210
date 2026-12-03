@@ -13,9 +13,6 @@
 <br/><br/>
 <a href="https://devryjin.online"><img src="https://img.shields.io/badge/Portfolio-2F6BFF?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 <a href="https://www.linkedin.com/in/mark-ryan-jancorda-6916a6204/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="https://www.facebook.com/Ryjin210/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"></a>
-<a href="https://twitter.com/Ryjinx210"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
-<a href="https://www.youtube.com/channel/UCyESp1RtvMEBPWJlAyBuWmA"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
 
 <br/><br/>
 
